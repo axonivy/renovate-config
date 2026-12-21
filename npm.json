@@ -9,7 +9,8 @@
     "timezone": "Europe/Zurich",
     "baseBranchPatterns": [
         "release/12.0",
-        "release/14.0"
+        "release/14.0",
+        "main"
     ],
     "labels": [
         "dependencies"
